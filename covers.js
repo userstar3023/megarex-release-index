@@ -85,7 +85,7 @@
   };
 
   window.MRX_COVERS = Object.fromEntries(Object.entries(ids).map(([title, id]) => [title, {
-    image: `https://doujinstyle.com/covers/${id}.jpeg`,
+      image: `assets/covers/${id}.jpg`,
     page: `https://doujinstyle.com/?p=page&type=1&id=${id}`,
     source: "DoujinStyle"
   }]));
