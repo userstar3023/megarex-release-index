@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="MEGAREX 레이블 발매작과 YouTube 재생목록을 탐색하는 비공식 아카이브">
+  <title>MEGAREX // Release Index</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+KR:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <header class="hero">
+    <nav class="topbar" aria-label="주요 메뉴">
+      <a class="wordmark" href="#top" aria-label="MEGAREX Release Index 홈">
+        <span class="official-emblem" aria-hidden="true"></span>
+        <span class="index-mark">MRX<span>/</span>INDEX</span>
+      </a>
+      <div class="nav-links">
+        <a href="#catalog">CATALOG</a>
+        <a href="#about">ABOUT</a>
+        <a href="https://www.megarex.info/" target="_blank" rel="noreferrer">OFFICIAL ↗</a>
+      </div>
+    </nav>
+
+    <div class="hero-grid" id="top">
+      <div class="hero-copy">
+        <p class="eyebrow">UNOFFICIAL PLAYLIST ARCHIVE · 2012—2026</p>
+        <h1>MEGA<span>REX</span><br>RELEASE<br>INDEX</h1>
+        <p class="lede">레이브에서 퓨처 코어, 하이테크와 보컬 팝까지.<br>MEGAREX의 발매작을 한곳에서 찾고 바로 듣는 비공식 색인.</p>
+      </div>
+      <aside class="hero-panel" aria-label="카탈로그 요약">
+        <div class="pulse-orbit" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="metric"><strong id="total-count">—</strong><span>RELEASES</span></div>
+        <div class="metric"><strong id="playlist-count">—</strong><span>DIRECT PLAYLISTS</span></div>
+        <div class="metric"><strong id="series-count">—</strong><span>SERIES</span></div>
+        <p>마지막 데이터 점검<br><b>2026.08.19 KST</b></p>
+      </aside>
+    </div>
+    <a class="scroll-cue" href="#catalog">SCROLL TO EXPLORE <span>↓</span></a>
+  </header>
+
+  <main>
+    <section class="catalog" id="catalog">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">FILTER / SEARCH / PLAY</p>
+          <h2>발매작 찾기</h2>
+        </div>
+        <p class="result-line"><b id="result-count">0</b>개를 표시 중이랍니다.</p>
+      </div>
+
+      <div class="controls" aria-label="카탈로그 필터">
+        <label class="search-box">
+          <span>SEARCH</span>
+          <input id="search" type="search" placeholder="앨범, 아티스트, 시리즈 검색" autocomplete="off">
+          <kbd>/</kbd>
+        </label>
+        <div class="filter-row" id="type-filters" role="group" aria-label="발매 유형">
+          <button class="filter active" data-filter="all">전체</button>
+          <button class="filter" data-filter="컴필레이션">컴필레이션</button>
+          <button class="filter" data-filter="아티스트 앨범">아티스트 앨범</button>
+          <button class="filter" data-filter="EP·특별반">EP·특별반</button>
+        </div>
+        <div class="filter-row compact" id="link-filters" role="group" aria-label="링크 상태">
+          <button class="filter active" data-link="all">모든 링크</button>
+          <button class="filter" data-link="direct">직접 재생목록</button>
+          <button class="filter" data-link="search">검색 필요</button>
+        </div>
+        <label class="sort-box">SORT
+          <select id="sort">
+            <option value="catalog">카탈로그 순</option>
+            <option value="newest">최신순</option>
+            <option value="title">제목순</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="active-summary" id="active-summary">전체 발매작</div>
+      <div class="album-grid" id="album-grid" aria-live="polite"></div>
+      <div class="empty" id="empty" hidden>
+        <b>NO SIGNAL</b>
+        <p>조건에 맞는 발매작이 없사와요. 철자를 줄이거나 필터를 풀어 보시와요.</p>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div>
+        <p class="eyebrow">ABOUT THIS INDEX</p>
+        <h2>정확함을 먼저,<br>화려함은 그다음.</h2>
+      </div>
+      <div class="about-copy">
+        <p>이 사이트는 MEGAREX 공식 사이트가 아닌 개인 정리용 비공식 아카이브랍니다. 사용자 제공 HTML, MEGAREX 공식 페이지·Bandcamp, DIVERSE DIRECT 및 공개 디스코그래피를 교차해 구성했사와요.</p>
+        <p><span class="status direct"></span><b>PLAYLIST</b>는 특정 앨범에 대응하는 YouTube 재생목록을 확인한 항목이며, <span class="status search"></span><b>SEARCH</b>는 아직 직접 재생목록을 검증하지 못해 YouTube 검색으로 연결되는 항목이랍니다.</p>
+        <p>디지털 싱글, 무료 배포 특전과 프로모션 CD는 공개 카탈로그에 따라 누락될 수 있사와요. 카드의 검색 링크에서 알맞은 재생목록을 찾으면 <code>data.js</code>의 URL만 교체해 곧바로 갱신할 수 있답니다.</p>
+        <div class="source-links">
+          <a href="https://www.megarex.info/" target="_blank" rel="noreferrer">MEGAREX OFFICIAL ↗</a>
+          <a href="https://megarex.jp/" target="_blank" rel="noreferrer">MEGAREX.JP ↗</a>
+          <a href="https://megarex-jp.bandcamp.com/music" target="_blank" rel="noreferrer">BANDCAMP ↗</a>
+          <a href="https://www.diverse.direct/category/megarex/" target="_blank" rel="noreferrer">DIVERSE DIRECT ↗</a>
+          <a href="https://doujinstyle.com/?p=search&result=MEGAREX&source=1&type=artist" target="_blank" rel="noreferrer">COVER SOURCE ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>CURATED FOR LISTENING · NOT FOR RESALE</p>
+    <a href="#top">BACK TO TOP ↑</a>
+  </footer>
+
+  <template id="album-template">
+    <article class="album-card">
+      <div class="cover">
+        <img class="cover-image" alt="" loading="lazy" decoding="async">
+        <a class="cover-source" target="_blank" rel="noreferrer" aria-label="DoujinStyle에서 표지 출처 열기">DS ↗</a>
+        <span class="cover-code"></span>
+        <span class="cover-index"></span>
+        <i></i><i></i>
+      </div>
+      <div class="card-body">
+        <div class="card-meta"><span class="type"></span><span class="year"></span></div>
+        <h3></h3>
+        <p class="artist"></p>
+        <p class="series"></p>
+        <div class="card-actions">
+          <a class="play" target="_blank" rel="noreferrer"><span class="play-icon">▶</span><span class="play-label"></span></a>
+          <button class="copy" title="앨범명 복사" aria-label="앨범명 복사">⧉</button>
+        </div>
+      </div>
+    </article>
+  </template>
+
+  <script src="covers.js"></script>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
